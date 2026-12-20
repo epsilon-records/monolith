@@ -2,7 +2,7 @@
 // Clean-room implementation: written from public, generic synthesis techniques
 // (PolyBLEP oscillators, TPT state-variable filter, one-pole envelope segments,
 // Paul Kellet's "economy" pink-noise filter). No third-party product code,
-// assets or disassembly were used. License: MIT (see LICENSE).
+// assets or disassembly were used. License: MITNC-1.0 (see LICENSE).
 
 #pragma once
 #include <cmath>

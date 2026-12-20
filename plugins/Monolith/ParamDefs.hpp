@@ -1,4 +1,4 @@
-// Shared parameter metadata (DSP + UI). License: MIT.
+// Shared parameter metadata (DSP + UI). License: MITNC-1.0.
 #pragma once
 #include "MonoEngine.hpp"
 #include <cmath>
