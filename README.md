@@ -2,7 +2,7 @@
 
 **A subtractive synthesizer plugin, mono or 10-voice poly, for macOS, Windows and Linux (VST3 · AU · CLAP · VST2).**
 
-Part of **[Epsilon Audio](https://github.com/natehouk/epsilon-plugins)**, a family of free plugins: Monolith, Caldera, Obsidian, Strata, Basalt, Gneiss, Mica, Flint, Granite, Magma, Schist, Slate, Talc, Geode and Malachite.
+Part of **[Epsilon Audio](https://github.com/natehouk/epsilon-plugins)**, a family of free, open-source plugins: Monolith, Caldera, Obsidian, Strata, Basalt, Gneiss, Mica, Flint, Granite, Magma, Schist, Slate, Talc, Geode and Malachite.
 
 ![Monolith](screenshot.png)
 
@@ -172,6 +172,6 @@ New parameters are always appended to the end of the list, so automation and sav
 
 ## License
 
-Monolith is released under the [MITNC-1.0 license](LICENSE) (source-available).
+Monolith is released under the [MIT License](LICENSE).
 
 It's built with [DPF](https://github.com/DISTRHO/DPF) and the NanoVG library bundled with it. `plugins/Monolith/ResizeHandle.hpp` comes from DPF's examples. Both are under the permissive ISC license, and their notices are kept in their files.

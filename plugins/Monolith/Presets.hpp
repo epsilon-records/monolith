@@ -1,6 +1,6 @@
 // Factory presets, shared by the DSP (host program list) and the UI selector.
 // Each preset lists only the parameters it changes from the engine defaults.
-// License: MITNC-1.0.
+// License: MIT.
 #pragma once
 #include "MonoEngine.hpp"
 #include <algorithm>

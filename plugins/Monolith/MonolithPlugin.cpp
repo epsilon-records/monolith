@@ -1,4 +1,4 @@
-// Monolith — DPF plugin wrapper: parameters, programs, MIDI, MIDI Learn, host transport. License: MITNC-1.0.
+// Monolith — DPF plugin wrapper: parameters, programs, MIDI, MIDI Learn, host transport. License: MIT.
 #include "DistrhoPlugin.hpp"
 #include "ParamDefs.hpp"
 #include "Presets.hpp"
@@ -27,7 +27,7 @@ protected:
     }
     const char* getMaker() const override { return "Epsilon Audio"; }
     const char* getHomePage() const override { return "https://epsilonrecords.com"; }
-    const char* getLicense() const override { return "LicenseRef-MITNC-1.0"; }
+    const char* getLicense() const override { return "MIT"; }
     uint32_t getVersion() const override { return d_version(2, 1, 0); }
 
     void initParameter(uint32_t i, Parameter& prm) override {
