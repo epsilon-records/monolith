@@ -77,7 +77,7 @@ jobs:
           cp -R bin/*.vst3 bin/*.component bin/*.clap dist/macos-universal/ 2>/dev/null || true
           [ -e bin/Monolith.vst ] && cp -R bin/Monolith.vst dist/macos-universal/
           cp docs/Monolith-Manual.html dist/macos-universal/
-          cd dist && ditto -c -k --keepParent macos-universal Monolith-macos-universal.zip
+          python3 .github/archive.py Monolith macos-universal
       - uses: actions/upload-artifact@v4
         with:
           name: Monolith-macos-universal
@@ -96,7 +96,7 @@ jobs:
       - run: make -C plugins/Monolith -j3 WINDOWS=true CC=x86_64-w64-mingw32-gcc CXX=x86_64-w64-mingw32-g++
       - run: |
           mkdir -p dist/windows-x64 && cp -R bin/Monolith.vst3 bin/Monolith.clap bin/Monolith-vst.dll docs/Monolith-Manual.html dist/windows-x64/
-          cd dist && zip -r Monolith-windows-x64.zip windows-x64
+          python3 .github/archive.py Monolith windows-x64
       - uses: actions/upload-artifact@v4
         with:
           name: Monolith-windows-x64
@@ -115,7 +115,7 @@ jobs:
       - run: make -C plugins/Monolith -j3
       - run: |
           mkdir -p dist/linux-x64 && cp -R bin/Monolith.vst3 bin/Monolith.clap bin/Monolith-vst.so docs/Monolith-Manual.html dist/linux-x64/
-          cd dist && zip -r Monolith-linux-x64.zip linux-x64
+          python3 .github/archive.py Monolith linux-x64
       - uses: actions/upload-artifact@v4
         with:
           name: Monolith-linux-x64
