@@ -41,7 +41,7 @@ jobs:
         run: |
           c++ -std=c++17 -O2 -I../plugins/Monolith features.cpp -o "$RUNNER_TEMP/features"
           "$RUNNER_TEMP/features"
-          lipo -verify_arch arm64 x86_64 ../bin/Monolith.vst3/Contents/MacOS/Monolith
+          lipo ../bin/Monolith.vst3/Contents/MacOS/Monolith -verify_arch arm64 x86_64
       - name: Sign and notarize (Developer ID when the secrets are set, otherwise ad-hoc)
         if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
         env:
