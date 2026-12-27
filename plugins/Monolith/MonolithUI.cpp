@@ -1,4 +1,4 @@
-// Monolith — custom vector UI (DPF/NanoVG). Original design. License: MITNC-1.0.
+// Monolith — custom vector UI (DPF/NanoVG). Original design. License: GPL-3.0-or-later.
 #include "DistrhoUI.hpp"
 #include "ParamDefs.hpp"
 #include "Presets.hpp"
