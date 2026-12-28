@@ -172,6 +172,6 @@ New parameters are always appended to the end of the list, so automation and sav
 
 ## License
 
-Monolith is released under the [MITNC-1.0 license](LICENSE) (source-available).
+Monolith is released under the [GPL-3.0-or-later license](LICENSE).
 
 It's built with [DPF](https://github.com/DISTRHO/DPF) and the NanoVG library bundled with it. `plugins/Monolith/ResizeHandle.hpp` comes from DPF's examples. Both are under the permissive ISC license, and their notices are kept in their files.
